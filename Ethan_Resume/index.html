@@ -3,91 +3,116 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ethan Icaza — Statistics Analyst & Community School Director</title>
+    <title>Ethan Icaza — Statistics Analyst &amp; Community School Director</title>
     <meta
       name="description"
-      content="Ethan E.B. Icaza is a Statistics Analyst at ESPN and Community School Director at the Boys & Girls Club of Hartford, based in West Hartford, Connecticut."
+      content="Ethan E.B. Icaza is a Statistics Analyst at ESPN and Community School Director at the Boys &amp; Girls Club of Hartford, based in West Hartford, Connecticut."
     />
-    <meta name="theme-color" content="#071018" />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content="Ethan Icaza" />
+    <meta
+      property="og:description"
+      content="Statistics Analyst at ESPN and Community School Director at the Boys &amp; Girls Club of Hartford."
+    />
+    <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <div class="shell">
-      <aside class="identity">
-        <div class="identity-top">
-          <p class="eyebrow">West Hartford, CT</p>
-          <a class="download ghost" href="EIcaza_Resume_final.pdf" download>
-            Download résumé
-          </a>
+    <a class="skip" href="#about">Skip to content</a>
+
+    <header class="nav">
+      <nav aria-label="Page">
+        <a href="#home" class="is-active">Home</a>
+        <a href="#about">About</a>
+        <a href="#journey">Journey</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="shapes" aria-hidden="true">
+          <span class="shape cube"></span>
+          <span class="shape ring"></span>
+          <span class="shape ball"></span>
+          <span class="shape pill"></span>
+          <span class="shape dot"></span>
         </div>
 
-        <div class="identity-copy">
-          <p class="role-kicker">Statistics Analyst I · ESPN</p>
+        <div class="hero-copy">
           <h1>
-            <span>Ethan</span>
-            <span>Icaza</span>
+            Hey there <span class="wave" aria-hidden="true">👋</span><br />
+            I am Ethan
           </h1>
-          <p class="role-line">Community School Director</p>
-          <p class="role-org">Boys &amp; Girls Club of Hartford</p>
-          <ul class="contact">
-            <li><a href="tel:+18609974674">(860) 997-4674</a></li>
-            <li><a href="mailto:icaza.ethan@gmail.com">icaza.ethan@gmail.com</a></li>
-          </ul>
-          <div class="orb" aria-hidden="true"></div>
+          <p class="hero-lede">
+            Statistics Analyst at ESPN and Community School Director at the
+            Boys &amp; Girls Club of Hartford. I keep live game data accurate
+            and lead school-site programs serving more than 800 young people.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#about">About me</a>
+            <a class="btn" href="#journey">
+              <span aria-hidden="true">😊</span> Let’s see my journey
+            </a>
+          </div>
         </div>
-      </aside>
 
-      <main id="content">
-        <header class="topbar">
-          <p class="topbar-title">Profile</p>
-          <nav aria-label="Page">
-            <a href="#overview">Overview</a>
-            <a href="#experience">Experience</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a class="download" href="EIcaza_Resume_final.pdf" download>Résumé PDF</a>
-          </nav>
-        </header>
+        <div class="hero-foot">
+          <ul class="icons">
+            <li>
+              <a href="mailto:icaza.ethan@gmail.com" aria-label="Email Ethan">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="3" />
+                  <path d="m4 7 8 6 8-6" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+18609974674" aria-label="Call Ethan">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A15.5 15.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2Z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="EIcaza_Resume_final.pdf" download aria-label="Download résumé (PDF)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+          <p class="hero-note">West Hartford, CT</p>
+        </div>
+      </section>
 
-        <section id="overview" class="block">
-          <h2>Overview</h2>
-          <dl class="facts">
-            <div>
-              <dt>ESPN</dt>
-              <dd>Statistics Analyst I</dd>
-            </div>
-            <div>
-              <dt>Education</dt>
-              <dd>B.S., Sport &amp; Leisure Management</dd>
-            </div>
-            <div>
-              <dt>Club</dt>
-              <dd>Community School Director</dd>
-            </div>
-            <div>
-              <dt>Location</dt>
-              <dd>West Hartford, CT</dd>
-            </div>
-          </dl>
+      <section id="about" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">About</p>
+          <h2>Live sports data and community programs</h2>
+        </div>
 
-          <h3>Background</h3>
-          <p class="lede">
-            I work across live sports data and community programs. At ESPN I
-            check the statistics that productions and products rely on, and I
-            keep play-by-play, clock, and score moving when the game is live.
-            At the Boys &amp; Girls Club of Hartford I lead school-site teams,
-            grants, and partnerships serving more than 800 young people.
+        <div class="about-grid">
+          <p class="lede reveal">
+            At ESPN I check the statistics that productions and products rely
+            on, and I keep play-by-play, clock, and score moving when the game
+            is live. At the Boys &amp; Girls Club of Hartford I lead school-site
+            teams, grants, and partnerships.
           </p>
 
-          <div class="split">
-            <article>
+          <div class="cards two">
+            <article class="card reveal">
               <h3>Live statistics</h3>
               <p>
                 Validation and quality control for the Statistics &amp;
@@ -95,7 +120,7 @@
                 in person when something on a game needs attention.
               </p>
             </article>
-            <article>
+            <article class="card reveal">
               <h3>Youth &amp; community</h3>
               <p>
                 Staffing, budgets, and grant compliance across two school
@@ -104,218 +129,228 @@
               </p>
             </article>
           </div>
-        </section>
+        </div>
 
-        <section id="experience" class="block">
-          <h2>Experience</h2>
-
-          <article class="job">
-            <header>
-              <div>
-                <h3>Statistics Analyst I</h3>
-                <p class="org">ESPN · Bristol, CT</p>
-              </div>
-              <p class="dates">Nov 2021 — Present</p>
-            </header>
-            <ul>
-              <li>
-                Ensure the accuracy and reliability of data from the Statistics
-                &amp; Information Group through validation and quality control.
-              </li>
-              <li>
-                Deliver quick, accurate play-by-play, clock-and-score, and other
-                real-time statistics that power ESPN products and productions.
-              </li>
-              <li>
-                Communicate game updates and issues quickly through Slack,
-                Teams, and in person.
-              </li>
-              <li>
-                Collaborate with cross-functional teams and outside providers to
-                bring data-driven insights into ESPN platforms.
-              </li>
-            </ul>
-          </article>
-
-          <article class="job">
-            <header>
-              <div>
-                <h3>Community School Director</h3>
-                <p class="org">Boys &amp; Girls Club of Hartford · Hartford, CT</p>
-              </div>
-              <p class="dates">Oct 2022 — Present</p>
-            </header>
-            <ul>
-              <li>
-                Recruit, schedule, and hire staff to build a diverse team across
-                two school sites.
-              </li>
-              <li>
-                Oversee and implement site grants, keeping compliance in place
-                for two schools and 800+ youth.
-              </li>
-              <li>
-                Partner with local organizations on community outreach,
-                fundraisers, and development days.
-              </li>
-              <li>
-                Work with executive staff on each site’s budget for the year
-                ahead, stretching funding and spotting gaps.
-              </li>
-              <li>
-                Co-lead the STEAM Committee, including the annual National Art
-                Contest and STEAM Fair.
-              </li>
-              <li>
-                Maintain relationships with school administrators, families,
-                community organizations, and external partners, and use those
-                ties to find opportunities and meet program goals.
-              </li>
-            </ul>
-          </article>
-
-          <article class="job">
-            <header>
-              <div>
-                <h3>Bloomfield Schools Director</h3>
-                <p class="org">Boys &amp; Girls Club of Hartford · Bloomfield, CT</p>
-              </div>
-              <p class="dates">Mar 2019 — Oct 2022</p>
-            </header>
-            <ul>
-              <li>
-                Directed programs for 300 students and 20 staff across three
-                after-school sites, supporting STEM learning for 2nd–6th graders
-                in Bloomfield.
-              </li>
-              <li>
-                Recruited, hired, and scheduled staff to build diverse teams
-                across three Club sites.
-              </li>
-              <li>
-                Built quarterly career-development sessions for groups of 12–15
-                staff as a National Certified Trainer for the Boys &amp; Girls
-                Club.
-              </li>
-              <li>
-                Set up program data collection, entry, and analysis to meet
-                grant requirements and support additional funding.
-              </li>
-            </ul>
-          </article>
-        </section>
-
-        <section id="education" class="block">
-          <h2>Education</h2>
-          <article class="job">
-            <header>
-              <div>
-                <h3>B.S., Sport and Leisure Management</h3>
-                <p class="org">Eastern Connecticut State University · Windham, CT</p>
-              </div>
-              <p class="dates">2016</p>
-            </header>
-            <p class="minor">Minor in Business Administration</p>
-          </article>
-        </section>
-
-        <section id="skills" class="block">
-          <h2>Skills</h2>
-          <ul class="gauges">
-            <li>
-              <div class="gauge">
-                <div class="gauge-arc" data-level="0.86"></div>
-                <div class="gauge-copy">
-                  <strong>Data</strong>
-                  <span>Quality &amp; reporting</span>
-                </div>
-              </div>
-            </li>
-            <li>
-              <div class="gauge">
-                <div class="gauge-arc" data-level="0.9"></div>
-                <div class="gauge-copy">
-                  <strong>Live ops</strong>
-                  <span>Game-day stats</span>
-                </div>
-              </div>
-            </li>
-            <li>
-              <div class="gauge">
-                <div class="gauge-arc" data-level="0.84"></div>
-                <div class="gauge-copy">
-                  <strong>Leadership</strong>
-                  <span>Teams &amp; training</span>
-                </div>
-              </div>
-            </li>
-            <li>
-              <div class="gauge">
-                <div class="gauge-arc" data-level="0.8"></div>
-                <div class="gauge-copy">
-                  <strong>Programs</strong>
-                  <span>Grants &amp; budgets</span>
-                </div>
-              </div>
-            </li>
-          </ul>
-
-          <div class="skill-grid">
-            <div>
-              <h3>Professional</h3>
-              <ul class="pills">
-                <li>Leadership</li>
-                <li>Team building</li>
-                <li>Community outreach</li>
-                <li>Strategic planning</li>
-                <li>Data reporting &amp; analysis</li>
-                <li>Event planning</li>
-                <li>Problem solving</li>
-                <li>Resource &amp; budget management</li>
-                <li>Written &amp; oral communication</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Technical</h3>
-              <ul class="pills">
-                <li>Microsoft Office</li>
-                <li>Smartsheet</li>
-                <li>Canva</li>
-                <li>Slack</li>
-              </ul>
-              <h3 class="spaced">Certifications</h3>
-              <ul class="plain">
-                <li>National Boys &amp; Girls Club Certified Trainer</li>
-                <li>First Aid &amp; CPR</li>
-                <li>Mental Health First Aid</li>
-              </ul>
-            </div>
+        <dl class="stats reveal">
+          <div>
+            <dt>Young people served</dt>
+            <dd>800+</dd>
           </div>
-        </section>
+          <div>
+            <dt>School sites directed</dt>
+            <dd>2</dd>
+          </div>
+          <div>
+            <dt>Joined ESPN</dt>
+            <dd>2021</dd>
+          </div>
+          <div>
+            <dt>Joined the Club</dt>
+            <dd>2019</dd>
+          </div>
+        </dl>
+      </section>
 
-        <section id="community" class="block community">
-          <h2>Community leadership</h2>
-          <article class="job">
-            <header>
-              <div>
-                <h3>Eagle Scout</h3>
-                <p class="org">Boy Scouts of America</p>
-              </div>
-              <p class="dates">2011</p>
-            </header>
-            <p class="minor">
+      <section id="journey" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Journey</p>
+          <h2>Experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <article class="card job">
+              <header>
+                <div>
+                  <h3>Statistics Analyst I</h3>
+                  <p class="org">ESPN · Bristol, CT</p>
+                </div>
+                <p class="dates">Nov 2021 — Present</p>
+              </header>
+              <ul>
+                <li>
+                  Ensure the accuracy and reliability of data from the
+                  Statistics &amp; Information Group through validation and
+                  quality control.
+                </li>
+                <li>
+                  Deliver quick, accurate play-by-play, clock-and-score, and
+                  other real-time statistics that power ESPN products and
+                  productions.
+                </li>
+                <li>
+                  Communicate game updates and issues quickly through Slack,
+                  Teams, and in person.
+                </li>
+                <li>
+                  Collaborate with cross-functional teams and outside providers
+                  to bring data-driven insights into ESPN platforms.
+                </li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="reveal">
+            <article class="card job">
+              <header>
+                <div>
+                  <h3>Community School Director</h3>
+                  <p class="org">Boys &amp; Girls Club of Hartford · Hartford, CT</p>
+                </div>
+                <p class="dates">Oct 2022 — Present</p>
+              </header>
+              <ul>
+                <li>
+                  Recruit, schedule, and hire staff to build a diverse team
+                  across two school sites.
+                </li>
+                <li>
+                  Oversee and implement site grants, keeping compliance in
+                  place for two schools and 800+ youth.
+                </li>
+                <li>
+                  Partner with local organizations on community outreach,
+                  fundraisers, and development days.
+                </li>
+                <li>
+                  Work with executive staff on each site’s budget for the year
+                  ahead, stretching funding and spotting gaps.
+                </li>
+                <li>
+                  Co-lead the STEAM Committee, including the annual National
+                  Art Contest and STEAM Fair.
+                </li>
+                <li>
+                  Maintain relationships with school administrators, families,
+                  community organizations, and external partners, and use those
+                  ties to find opportunities and meet program goals.
+                </li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="reveal">
+            <article class="card job">
+              <header>
+                <div>
+                  <h3>Bloomfield Schools Director</h3>
+                  <p class="org">Boys &amp; Girls Club of Hartford · Bloomfield, CT</p>
+                </div>
+                <p class="dates">Mar 2019 — Oct 2022</p>
+              </header>
+              <ul>
+                <li>
+                  Directed programs for 300 students and 20 staff across three
+                  after-school sites, supporting STEM learning for 2nd–6th
+                  graders in Bloomfield.
+                </li>
+                <li>
+                  Recruited, hired, and scheduled staff to build diverse teams
+                  across three Club sites.
+                </li>
+                <li>
+                  Built quarterly career-development sessions for groups of
+                  12–15 staff as a National Certified Trainer for the Boys
+                  &amp; Girls Club.
+                </li>
+                <li>
+                  Set up program data collection, entry, and analysis to meet
+                  grant requirements and support additional funding.
+                </li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Skills</p>
+          <h2>What I bring</h2>
+        </div>
+
+        <div class="cards three">
+          <article class="card reveal">
+            <h3>Professional</h3>
+            <ul class="pills">
+              <li>Leadership</li>
+              <li>Team building</li>
+              <li>Community outreach</li>
+              <li>Strategic planning</li>
+              <li>Data reporting &amp; analysis</li>
+              <li>Event planning</li>
+              <li>Problem solving</li>
+              <li>Resource &amp; budget management</li>
+              <li>Written &amp; oral communication</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Technical</h3>
+            <ul class="pills">
+              <li>Microsoft Office</li>
+              <li>Smartsheet</li>
+              <li>Canva</li>
+              <li>Slack</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Certifications</h3>
+            <ul class="checks">
+              <li>National Boys &amp; Girls Club Certified Trainer</li>
+              <li>First Aid &amp; CPR</li>
+              <li>Mental Health First Aid</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="section-head reveal">
+          <p class="kicker">Education</p>
+          <h2>Education &amp; community</h2>
+        </div>
+
+        <div class="cards two">
+          <article class="card reveal">
+            <p class="dates">2016</p>
+            <h3>B.S., Sport and Leisure Management</h3>
+            <p class="org">Eastern Connecticut State University · Windham, CT</p>
+            <p>Minor in Business Administration</p>
+          </article>
+          <article class="card reveal">
+            <p class="dates">2011</p>
+            <h3>Eagle Scout</h3>
+            <p class="org">Boy Scouts of America</p>
+            <p>
               Held a range of leadership roles and completed an extensive
               community service project to earn the rank of Eagle Scout.
             </p>
           </article>
-        </section>
+        </div>
+      </section>
 
-        <footer>
-          <p>Ethan E.B. Icaza</p>
-          <a href="EIcaza_Resume_final.pdf" download>Download résumé (PDF)</a>
-        </footer>
-      </main>
-    </div>
+      <section id="contact" class="section contact">
+        <div class="reveal">
+          <p class="kicker">Contact</p>
+          <h2>Let’s talk <span aria-hidden="true">🤝</span></h2>
+          <p class="lede">
+            The fastest way to reach me is email or phone. My full résumé is
+            available as a PDF.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="mailto:icaza.ethan@gmail.com">icaza.ethan@gmail.com</a>
+            <a class="btn" href="tel:+18609974674">(860) 997-4674</a>
+            <a class="btn" href="EIcaza_Resume_final.pdf" download>Download résumé</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Ethan E.B. Icaza</p>
+      <p>West Hartford, Connecticut</p>
+    </footer>
+
     <script src="script.js"></script>
   </body>
 </html>

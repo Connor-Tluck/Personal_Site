@@ -1,32 +1,43 @@
-const arcs = document.querySelectorAll(".gauge-arc");
+document.documentElement.classList.add("js");
 
-const paint = () => {
-  arcs.forEach((arc, index) => {
-    const level = arc.dataset.level || "0.75";
-    arc.style.setProperty("--level", "0");
-    window.setTimeout(() => {
-      arc.style.setProperty("--level", level);
-    }, 90 * index + 40);
+const links = [...document.querySelectorAll(".nav a")];
+const sections = links
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+const reveals = document.querySelectorAll(".reveal");
+
+const setActive = (id) => {
+  links.forEach((link) => {
+    const active = link.getAttribute("href") === `#${id}`;
+    link.classList.toggle("is-active", active);
+    if (active) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
   });
 };
 
-if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  arcs.forEach((arc) => {
-    arc.style.setProperty("--level", arc.dataset.level || "0.75");
-  });
-} else if ("IntersectionObserver" in window) {
-  const observer = new IntersectionObserver(
+if ("IntersectionObserver" in window) {
+  // Highlight the nav link for whichever section crosses the middle of the viewport.
+  const spy = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) setActive(entry.target.id);
+      });
+    },
+    { rootMargin: "-45% 0px -55% 0px" }
+  );
+  sections.forEach((section) => spy.observe(section));
+
+  const reveal = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
-        paint();
-        observer.disconnect();
+        entry.target.classList.add("is-visible");
+        reveal.unobserve(entry.target);
       });
     },
-    { threshold: 0.4 }
+    { threshold: 0.12 }
   );
-  const list = document.querySelector(".gauges");
-  if (list) observer.observe(list);
+  reveals.forEach((el) => reveal.observe(el));
 } else {
-  paint();
+  reveals.forEach((el) => el.classList.add("is-visible"));
 }
