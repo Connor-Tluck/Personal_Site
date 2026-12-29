@@ -2,7 +2,7 @@
 
 Personal site for Ethan E.B. Icaza, Statistics Analyst at ESPN and Community School Director at the Boys & Girls Club of Hartford.
 
-It is a static page with no build step: `index.html`, `styles.css`, and `script.js`. The résumé PDF linked from the page is `EIcaza_Resume_final.pdf`.
+It is a static page with no build step: `index.html`, `styles.css`, and `script.js`. The resume PDF linked from the page is `EIcaza_Resume_final.pdf`.
 
 ## Run locally
 
