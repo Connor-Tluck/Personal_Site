@@ -4,11 +4,11 @@
   --ink: light-dark(oklch(21% 0.015 255), oklch(94% 0.006 250));
   --soft: light-dark(oklch(45% 0.015 255), oklch(72% 0.012 250));
   --rule: light-dark(oklch(88% 0.008 250), oklch(29% 0.014 255));
-  --accent: light-dark(oklch(48% 0.19 262), oklch(78% 0.13 255));
+  --accent: light-dark(oklch(46% 0.13 158), oklch(80% 0.15 158));
   --side: clamp(280px, 30vw, 380px);
-  --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
-  --sans: "Geist", "Helvetica Neue", Arial, sans-serif;
-  --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --display: "Red Hat Display", "Helvetica Neue", Arial, sans-serif;
+  --sans: "Red Hat Text", "Helvetica Neue", Arial, sans-serif;
+  --mono: "Red Hat Mono", ui-monospace, "SF Mono", Menlo, monospace;
 }
 
 :root[data-theme="light"] {
@@ -119,9 +119,7 @@ a:hover {
 /* Mono labels */
 
 .now dt,
-.side nav span,
 .side-foot,
-h2,
 .figures dt,
 .dates,
 .spec dt,
@@ -160,16 +158,12 @@ main {
 /* Sidebar */
 
 h1 {
-  font-family: var(--serif);
-  font-size: clamp(3.2rem, 5.6vw, 4.8rem);
-  font-weight: 400;
-  letter-spacing: -0.02em;
+  max-width: 6ch;
+  font-family: var(--display);
+  font-size: clamp(2.8rem, 4.6vw, 4rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
   line-height: 0.95;
-}
-
-h1 em {
-  display: block;
-  color: var(--accent);
 }
 
 .tagline {
@@ -215,29 +209,23 @@ h1 em {
 
 .side nav {
   display: grid;
-  gap: 2px;
 }
 
 .side nav a {
-  display: flex;
-  align-items: baseline;
-  gap: 14px;
-  padding: 5px 0;
+  padding: 5px 0 5px 14px;
+  border-left: 2px solid var(--rule);
   color: var(--soft);
+  font-weight: 500;
   text-decoration: none;
 }
 
-.side nav a:hover,
-.side nav a[aria-current] {
+.side nav a:hover {
   color: var(--ink);
 }
 
-.side nav span {
-  color: var(--soft);
-}
-
-.side nav a[aria-current] span {
-  color: var(--accent);
+.side nav a[aria-current] {
+  border-left-color: var(--accent);
+  color: var(--ink);
 }
 
 .side-foot {
@@ -282,27 +270,24 @@ section {
 }
 
 h2 {
-  display: flex;
-  gap: 14px;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
   padding-bottom: 10px;
-  border-bottom: 1px solid var(--rule);
-  color: var(--soft);
-  font-weight: 400;
-  text-transform: uppercase;
-}
-
-h2 span {
-  color: var(--accent);
+  border-bottom: 2px solid var(--ink);
+  font-family: var(--display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
 }
 
 .lead {
-  max-width: 22ch;
-  margin-bottom: 22px;
-  font-family: var(--serif);
-  font-size: clamp(2rem, 4.2vw, 3.1rem);
-  letter-spacing: -0.015em;
-  line-height: 1.08;
+  max-width: 24ch;
+  margin-bottom: 20px;
+  font-family: var(--display);
+  font-size: clamp(1.75rem, 3.3vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
   text-wrap: balance;
 }
 
@@ -332,9 +317,11 @@ h2 span {
 }
 
 .figures dd {
-  font-family: var(--serif);
-  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-family: var(--display);
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  font-weight: 900;
   font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
   line-height: 1;
 }
 
@@ -380,8 +367,9 @@ details[open] summary::after {
 
 .role {
   grid-area: role;
+  font-family: var(--display);
   font-size: 1.2rem;
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.3;
 }
 

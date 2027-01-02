@@ -6,12 +6,13 @@ It is a static page with no build step: `index.html`, `styles.css`, and `script.
 
 ## Design variations
 
-Two alternative designs live alongside the main page so they can be compared. Each is self-contained in its own folder.
+Three alternative designs live alongside the main page so they can be compared. Each is self-contained in its own folder.
 
 - `/v2` — "Stat sheet": light, table-led layout with a career table.
 - `/v3` — "Index": editorial two-column layout with a light/dark toggle.
+- `/v4` — "In motion": large animated type, a live Galton board drawn on a canvas, and scroll-linked effects.
 
-Both carry a `noindex` tag while they are trials. To promote one, move its files to this folder's root.
+All carry a `noindex` tag while they are trials. To promote one, move its files to this folder's root.
 
 ## Run locally
 
