@@ -4,6 +4,15 @@ Personal site for Ethan E.B. Icaza, Statistics Analyst at ESPN and Community Sch
 
 It is a static page with no build step: `index.html`, `styles.css`, and `script.js`. The resume PDF linked from the page is `EIcaza_Resume_final.pdf`.
 
+## Design variations
+
+Two alternative designs live alongside the main page so they can be compared. Each is self-contained in its own folder.
+
+- `/v2` — "Stat sheet": light, table-led layout with a career table.
+- `/v3` — "Index": editorial two-column layout with a light/dark toggle.
+
+Both carry a `noindex` tag while they are trials. To promote one, move its files to this folder's root.
+
 ## Run locally
 
 ```bash
